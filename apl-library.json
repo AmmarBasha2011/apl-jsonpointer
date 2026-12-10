@@ -1,0 +1,20 @@
+{
+  "name": "jsonpointer",
+  "package": "jsonpointer",
+  "version": "1.0.0",
+  "title": "مكتبة jsonpointer للغة APL",
+  "description": "مكتبة jsonpointer للغة APL. كلمات عربية للغة APL تلف حزمة jsonpointer.",
+  "entry": "jsonpointer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonpointer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonpointer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonpointer"
+}
